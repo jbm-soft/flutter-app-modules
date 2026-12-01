@@ -14,5 +14,13 @@
     "filename": "widget_test.dart",
     "summary": "This is a basic Flutter widget test.",
     "published_at": "2026-11-30T09:17:47"
+  },
+  {
+    "id": "251222-whitesound-help-dialog-4eb8bb",
+    "dir_name": "251222-whitesound-help-dialog",
+    "language": "Dart / Flutter",
+    "filename": "help_dialog.dart",
+    "summary": "Reusable Dart / Flutter module featuring `HelpDialog` (`help_dialog.dart`).",
+    "published_at": "2026-12-01T19:18:00"
   }
 ]
