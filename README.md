@@ -3,7 +3,7 @@
 Reusable Flutter & Dart modules for IAP, state management, audio, HUD, and mobile utilities.
 
 > 🌐 Website: [https://jbmsoft.co.kr](https://jbmsoft.co.kr)  
-> 📦 Published Modules: **3**
+> 📦 Published Modules: **4**
 
 ---
 
@@ -14,6 +14,7 @@ Reusable Flutter & Dart modules for IAP, state management, audio, HUD, and mobil
 | [idle_battle_game.dart](modules/20260307fluttergames-idle-battle-game) | `Dart / Flutter` | Reusable Dart / Flutter module featuring `IdleBattleGame` (`idle_battle_game.dart`). |
 | [widget_test.dart](modules/20260307fluttergames-widget-test) | `Dart / Flutter` | This is a basic Flutter widget test. |
 | [help_dialog.dart](modules/251222-whitesound-help-dialog) | `Dart / Flutter` | Reusable Dart / Flutter module featuring `HelpDialog` (`help_dialog.dart`). |
+| [widgets.dart](modules/flutter-project-widgets) | `Dart / Flutter` | Reusable Dart / Flutter module featuring `SeniorCard` (`widgets.dart`). |
 
 ---
 

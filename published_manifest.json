@@ -22,5 +22,13 @@
     "filename": "help_dialog.dart",
     "summary": "Reusable Dart / Flutter module featuring `HelpDialog` (`help_dialog.dart`).",
     "published_at": "2026-12-01T19:18:00"
+  },
+  {
+    "id": "flutter-project-widgets-d04290",
+    "dir_name": "flutter-project-widgets",
+    "language": "Dart / Flutter",
+    "filename": "widgets.dart",
+    "summary": "Reusable Dart / Flutter module featuring `SeniorCard` (`widgets.dart`).",
+    "published_at": "2026-12-04T09:17:57"
   }
 ]
