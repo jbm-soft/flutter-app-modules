@@ -38,5 +38,13 @@
     "filename": "game_view.dart",
     "summary": "게임 뷰 (거북이 이동 및 전투 영역)",
     "published_at": "2026-12-05T19:17:47"
+  },
+  {
+    "id": "flutter-project-app-info-c7c01f",
+    "dir_name": "flutter-project-app-info",
+    "language": "Dart / Flutter",
+    "filename": "app_info.dart",
+    "summary": "앱 버전, 빌드 번호 등을 가져옵니다.",
+    "published_at": "2026-12-06T19:17:47"
   }
 ]
