@@ -46,5 +46,13 @@
     "filename": "app_info.dart",
     "summary": "앱 버전, 빌드 번호 등을 가져옵니다.",
     "published_at": "2026-12-06T19:17:47"
+  },
+  {
+    "id": "25001-demonslayer-wallpaper-wallpaper-grid-bb139f",
+    "dir_name": "25001-demonslayer-wallpaper-wallpaper-grid",
+    "language": "Dart / Flutter",
+    "filename": "wallpaper_grid.dart",
+    "summary": "Reusable Dart / Flutter module featuring `WallpaperGrid` (`wallpaper_grid.dart`).",
+    "published_at": "2026-12-08T09:17:45"
   }
 ]
