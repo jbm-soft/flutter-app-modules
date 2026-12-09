@@ -54,5 +54,13 @@
     "filename": "wallpaper_grid.dart",
     "summary": "Reusable Dart / Flutter module featuring `WallpaperGrid` (`wallpaper_grid.dart`).",
     "published_at": "2026-12-08T09:17:45"
+  },
+  {
+    "id": "251222-whitesound-sound-tile-e28b8d",
+    "dir_name": "251222-whitesound-sound-tile",
+    "language": "Dart / Flutter",
+    "filename": "sound_tile.dart",
+    "summary": "개별 사운드 타일 위젯 (Glassmorphism 스타일)",
+    "published_at": "2026-12-09T09:17:46"
   }
 ]
