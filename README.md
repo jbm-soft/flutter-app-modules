@@ -3,7 +3,7 @@
 Reusable Flutter & Dart modules for IAP, state management, audio, HUD, and mobile utilities.
 
 > 🌐 Website: [https://jbmsoft.co.kr](https://jbmsoft.co.kr)  
-> 📦 Published Modules: **8**
+> 📦 Published Modules: **9**
 
 ---
 
@@ -19,6 +19,7 @@ Reusable Flutter & Dart modules for IAP, state management, audio, HUD, and mobil
 | [app_info.dart](modules/flutter-project-app-info) | `Dart / Flutter` | 앱 버전, 빌드 번호 등을 가져옵니다. |
 | [wallpaper_grid.dart](modules/25001-demonslayer-wallpaper-wallpaper-grid) | `Dart / Flutter` | Reusable Dart / Flutter module featuring `WallpaperGrid` (`wallpaper_grid.dart`). |
 | [sound_tile.dart](modules/251222-whitesound-sound-tile) | `Dart / Flutter` | 개별 사운드 타일 위젯 (Glassmorphism 스타일) |
+| [sound_manager.dart](modules/spirit-tree-game-sound-manager) | `Dart / Flutter` | Reusable Dart / Flutter module featuring `FlowTrackInfo` (`sound_manager.dart`). |
 
 ---
 

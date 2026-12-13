@@ -62,5 +62,13 @@
     "filename": "sound_tile.dart",
     "summary": "개별 사운드 타일 위젯 (Glassmorphism 스타일)",
     "published_at": "2026-12-09T09:17:46"
+  },
+  {
+    "id": "spirit-tree-game-sound-manager-ba0430",
+    "dir_name": "spirit-tree-game-sound-manager",
+    "language": "Dart / Flutter",
+    "filename": "sound_manager.dart",
+    "summary": "Reusable Dart / Flutter module featuring `FlowTrackInfo` (`sound_manager.dart`).",
+    "published_at": "2026-12-13T09:17:22"
   }
 ]
