@@ -3,7 +3,7 @@
 Reusable Flutter & Dart modules for IAP, state management, audio, HUD, and mobile utilities.
 
 > 🌐 Website: [https://jbmsoft.co.kr](https://jbmsoft.co.kr)  
-> 📦 Published Modules: **9**
+> 📦 Published Modules: **10**
 
 ---
 
@@ -20,6 +20,7 @@ Reusable Flutter & Dart modules for IAP, state management, audio, HUD, and mobil
 | [wallpaper_grid.dart](modules/25001-demonslayer-wallpaper-wallpaper-grid) | `Dart / Flutter` | Reusable Dart / Flutter module featuring `WallpaperGrid` (`wallpaper_grid.dart`). |
 | [sound_tile.dart](modules/251222-whitesound-sound-tile) | `Dart / Flutter` | 개별 사운드 타일 위젯 (Glassmorphism 스타일) |
 | [sound_manager.dart](modules/spirit-tree-game-sound-manager) | `Dart / Flutter` | Reusable Dart / Flutter module featuring `FlowTrackInfo` (`sound_manager.dart`). |
+| [num_format.dart](modules/idle-baseball-num-format) | `Dart / Flutter` | 방치형 게임은 재화가 1e100 단위까지 자라기 때문에 double 을 그대로 쓰되, |
 
 ---
 
