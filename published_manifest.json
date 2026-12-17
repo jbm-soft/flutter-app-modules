@@ -86,5 +86,13 @@
     "filename": "timer_dialog.dart",
     "summary": "Reusable Dart / Flutter module featuring `TimerDialog` (`timer_dialog.dart`).",
     "published_at": "2026-12-16T09:17:37"
+  },
+  {
+    "id": "flutter-project-ad-utils-950437",
+    "dir_name": "flutter-project-ad-utils",
+    "language": "Dart / Flutter",
+    "filename": "ad_utils.dart",
+    "summary": "리워드 광고 표시 유틸리티 (오프라인/광고차단 우회 방어 포함)",
+    "published_at": "2026-12-17T09:17:12"
   }
 ]
