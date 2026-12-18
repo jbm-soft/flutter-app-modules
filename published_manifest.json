@@ -94,5 +94,13 @@
     "filename": "ad_utils.dart",
     "summary": "리워드 광고 표시 유틸리티 (오프라인/광고차단 우회 방어 포함)",
     "published_at": "2026-12-17T09:17:12"
+  },
+  {
+    "id": "jbmsoft-senior-apps-iap-service-179958",
+    "dir_name": "jbmsoft-senior-apps-iap-service",
+    "language": "Dart / Flutter",
+    "filename": "iap_service.dart",
+    "summary": "Reusable Dart / Flutter module featuring `IapService` (`iap_service.dart`).",
+    "published_at": "2026-12-18T09:17:13"
   }
 ]
