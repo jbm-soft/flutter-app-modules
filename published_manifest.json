@@ -102,5 +102,13 @@
     "filename": "iap_service.dart",
     "summary": "Reusable Dart / Flutter module featuring `IapService` (`iap_service.dart`).",
     "published_at": "2026-12-18T09:17:13"
+  },
+  {
+    "id": "cosmic-shell-turtle-visualizer-bf371f",
+    "dir_name": "cosmic-shell-turtle-visualizer",
+    "language": "Dart / Flutter",
+    "filename": "turtle_visualizer.dart",
+    "summary": "거북이 시각화 위젯 (Stack 기반 레이어드 이미지)",
+    "published_at": "2026-12-19T19:17:14"
   }
 ]
