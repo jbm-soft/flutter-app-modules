@@ -110,5 +110,13 @@
     "filename": "turtle_visualizer.dart",
     "summary": "거북이 시각화 위젯 (Stack 기반 레이어드 이미지)",
     "published_at": "2026-12-19T19:17:14"
+  },
+  {
+    "id": "money-hero-stream-fake-chat-data-83ea92",
+    "dir_name": "money-hero-stream-fake-chat-data",
+    "language": "Dart / Flutter",
+    "filename": "fake_chat_data.dart",
+    "summary": "가짜 채팅 데이터 클래스",
+    "published_at": "2026-12-24T09:17:58"
   }
 ]
