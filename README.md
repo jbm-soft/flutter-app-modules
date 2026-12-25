@@ -3,7 +3,7 @@
 Reusable Flutter & Dart modules for IAP, state management, audio, HUD, and mobile utilities.
 
 > 🌐 Website: [https://jbmsoft.co.kr](https://jbmsoft.co.kr)  
-> 📦 Published Modules: **15**
+> 📦 Published Modules: **16**
 
 ---
 
@@ -26,6 +26,7 @@ Reusable Flutter & Dart modules for IAP, state management, audio, HUD, and mobil
 | [iap_service.dart](modules/jbmsoft-senior-apps-iap-service) | `Dart / Flutter` | Reusable Dart / Flutter module featuring `IapService` (`iap_service.dart`). |
 | [turtle_visualizer.dart](modules/cosmic-shell-turtle-visualizer) | `Dart / Flutter` | 거북이 시각화 위젯 (Stack 기반 레이어드 이미지) |
 | [fake_chat_data.dart](modules/money-hero-stream-fake-chat-data) | `Dart / Flutter` | 가짜 채팅 데이터 클래스 |
+| [ad_helper.dart](modules/spirit-tree-game-ad-helper) | `Dart / Flutter` | Google official Android rewarded test ad unit ID for debug/profile builds. |
 
 ---
 

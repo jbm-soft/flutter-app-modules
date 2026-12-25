@@ -118,5 +118,13 @@
     "filename": "fake_chat_data.dart",
     "summary": "가짜 채팅 데이터 클래스",
     "published_at": "2026-12-24T09:17:58"
+  },
+  {
+    "id": "spirit-tree-game-ad-helper-95e888",
+    "dir_name": "spirit-tree-game-ad-helper",
+    "language": "Dart / Flutter",
+    "filename": "ad_helper.dart",
+    "summary": "Google official Android rewarded test ad unit ID for debug/profile builds.",
+    "published_at": "2026-12-25T09:17:58"
   }
 ]
