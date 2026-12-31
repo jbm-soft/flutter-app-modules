@@ -3,7 +3,7 @@
 Reusable Flutter & Dart modules for IAP, state management, audio, HUD, and mobile utilities.
 
 > 🌐 Website: [https://jbmsoft.co.kr](https://jbmsoft.co.kr)  
-> 📦 Published Modules: **18**
+> 📦 Published Modules: **19**
 
 ---
 
@@ -29,6 +29,7 @@ Reusable Flutter & Dart modules for IAP, state management, audio, HUD, and mobil
 | [ad_helper.dart](modules/spirit-tree-game-ad-helper) | `Dart / Flutter` | Google official Android rewarded test ad unit ID for debug/profile builds. |
 | [portrait.dart](modules/1005-idle-senchakjun-portrait) | `Dart / Flutter` | 100% 알파 누끼 스프라이트 액터 (사각 배경/테두리 완전 제거 + 바닥 타원 그림자 + 스킨 아우라/착용 장식 + 피격 플래시) |
 | [hud.dart](modules/1005-idle-senchakjun-hud) | `Dart / Flutter` | Reusable Dart / Flutter module featuring `CurrencyChip` (`hud.dart`). |
+| [leaderboard_service.dart](modules/spirit-tree-game-leaderboard-service) | `Dart / Flutter` | 리더보드 ID (Google Play Console에서 생성한 리더보드 ID) |
 
 ---
 

@@ -142,5 +142,13 @@
     "filename": "hud.dart",
     "summary": "Reusable Dart / Flutter module featuring `CurrencyChip` (`hud.dart`).",
     "published_at": "2026-12-30T09:17:29"
+  },
+  {
+    "id": "spirit-tree-game-leaderboard-service-70059b",
+    "dir_name": "spirit-tree-game-leaderboard-service",
+    "language": "Dart / Flutter",
+    "filename": "leaderboard_service.dart",
+    "summary": "리더보드 ID (Google Play Console에서 생성한 리더보드 ID)",
+    "published_at": "2026-12-31T19:17:19"
   }
 ]
