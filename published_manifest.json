@@ -150,5 +150,13 @@
     "filename": "leaderboard_service.dart",
     "summary": "리더보드 ID (Google Play Console에서 생성한 리더보드 ID)",
     "published_at": "2026-12-31T19:17:19"
+  },
+  {
+    "id": "flutter-project-colors-69579e",
+    "dir_name": "flutter-project-colors",
+    "language": "Dart / Flutter",
+    "filename": "colors.dart",
+    "summary": "Modern Pop Studio Palette (Brawl Stars × Subway Surfers × Modern Korean Casual UI)",
+    "published_at": "2027-01-02T19:17:50"
   }
 ]
